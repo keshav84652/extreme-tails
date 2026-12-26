@@ -70,7 +70,7 @@ Where outliers drive transformation. This research platform explores the extreme
 
 ## Explore the Garden
 
-- **Search**: Find specific concepts across 25+ interconnected articles
+- **Search**: Find specific concepts across 18 interconnected articles
 - **Graph view**: Visualize knowledge connections and discovery paths
 - **Tags**: #ai, #economics, #neuroscience, #huberman, #anthropic, #technical
 - **Wikilinks**: Follow bidirectional links between related concepts

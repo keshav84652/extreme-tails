@@ -198,7 +198,7 @@ Proper sleep optimization directly enhances the learning mechanisms discussed in
 - **Attention systems**: Maintaining focus during wakefulness
 - **Emotional regulation**: Managing stress and maintaining motivation
 
-The protocols here work synergistically with [[Learning/Techniques/learning-optimization-techniques|learning optimization techniques]] to create a comprehensive system for cognitive enhancement.
+The protocols here work synergistically with learning optimization techniques to create a comprehensive system for cognitive enhancement.
 
 ## Troubleshooting Common Issues
 
@@ -271,7 +271,7 @@ Remember: consistency trumps perfection. Implement these protocols gradually, pa
 
 **Related Reading:**
 - [[Learning/Neuroscience/accessible-article-revised|Your Brain is a Self-Learning AI]] - How sleep supports learning mechanisms
-- [[Learning/Techniques/learning-optimization-techniques|Learning Optimization Techniques]] - Complementary cognitive enhancement strategies  
+- Learning Optimization Techniques - Complementary cognitive enhancement strategies  
 - [[Learning/Huberman/dopamine-motivation-systems|Dopamine and Motivation Systems]] - Understanding the reward systems that sleep affects
 
 **Scientific References:**

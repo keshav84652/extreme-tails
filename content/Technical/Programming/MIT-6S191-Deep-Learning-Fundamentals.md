@@ -402,9 +402,9 @@ This foundational understanding of perceptrons, neural networks, and training pr
 
 1. **[[MIT-6S191-Deep-Sequence-Modeling|Deep Sequence Modeling]]**: RNNs, LSTMs, and Transformers
 2. **[[MIT-6S191-Convolutional-Neural-Networks|Convolutional Neural Networks]]**: Computer vision applications
-3. **[[MIT-6S191-Deep-Generative-Modeling|Deep Generative Modeling]]**: GANs and Variational Autoencoders
-4. **[[MIT-6S191-Deep-Reinforcement-Learning|Deep Reinforcement Learning]]**: Agent-based learning
-5. **[[MIT-6S191-Limitations-and-New-Frontiers|Limitations and New Frontiers]]**: Current challenges and future directions
+3. **Deep Generative Modeling**: GANs and Variational Autoencoders
+4. **Deep Reinforcement Learning**: Agent-based learning
+5. **Limitations and New Frontiers**: Current challenges and future directions
 
 The journey from simple perceptrons to sophisticated deep learning systems represents one of the most significant advances in computational intelligence. Armed with these fundamentals, you're ready to explore the vast landscape of modern AI applications and contribute to the ongoing revolution in machine learning.
 

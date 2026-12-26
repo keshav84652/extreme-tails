@@ -217,7 +217,7 @@ Properly regulated dopamine impacts:
 Dopamine optimization works synergistically with:
 - **[[Learning/Huberman/complete-huberman-sleep-optimization-protocol|Sleep protocols]]**: Dopamine resets during quality sleep
 - **[[Learning/Neuroscience/accessible-article-revised|Learning systems]]**: Motivation essential for effective learning
-- **[[Learning/Techniques/learning-optimization-techniques|Cognitive enhancement]]**: Drive supports sustained mental effort
+- **Cognitive enhancement**: Drive supports sustained mental effort
 
 ## Troubleshooting Common Dopamine Issues
 
@@ -297,7 +297,7 @@ Master your dopamine, and you master your motivation. Master your motivation, an
 **Related Reading:**
 - [[Learning/Huberman/complete-huberman-sleep-optimization-protocol|Complete Huberman Sleep Optimization]] - How sleep resets dopamine systems
 - [[Learning/Neuroscience/accessible-article-revised|Your Brain is a Self-Learning AI]] - Dopamine's role in learning and neuroplasticity
-- [[Learning/Techniques/learning-optimization-techniques|Learning Optimization Techniques]] - Using motivation for skill acquisition
+- Learning Optimization Techniques - Using motivation for skill acquisition
 
 **Scientific References:**
 - Huberman, A. "The Science of Motivation, Drive & Goal Achievement." Huberman Lab Podcast.

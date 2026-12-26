@@ -489,13 +489,13 @@ Dr. Huberman's research reveals sleep optimization as one of the most powerful i
 
 ### Continue Your Neuroscience Journey
 
-1. **[[Huberman-Lab-Dopamine-and-Motivation-Systems|Dopamine and Motivation Systems]]**: Understanding the drive and reward systems
-2. **[[Huberman-Lab-Stress-and-Recovery-Optimization|Stress and Recovery Optimization]]**: Managing the nervous system's response to challenges
+1. **Dopamine and Motivation Systems**: Understanding the drive and reward systems
+2. **Stress and Recovery Optimization**: Managing the nervous system's response to challenges
 3. **[[MIT-6S191-Deep-Learning-Fundamentals|MIT Deep Learning Fundamentals]]**: How understanding biological systems informs artificial intelligence
 
 ## Related Resources
 
-- **[[Huberman-Lab-The-Nervous-System-Fundamentals|The Nervous System Fundamentals]]**: Foundational neuroscience concepts
+- **The Nervous System Fundamentals**: Foundational neuroscience concepts
 - **[[MIT-6S191-Deep-Sequence-Modeling|Deep Sequence Modeling]]**: Temporal pattern recognition in biological and artificial systems
 - **[[NVIDIA-CUDA-From-History-to-AI-Revolution|CUDA and AI Revolution]]**: Technology inspired by biological parallel processing
 

@@ -571,8 +571,8 @@ The principles learned in sequence modeling extend far beyond natural language p
 ### Continue Your Deep Learning Journey
 
 1. **[[MIT-6S191-Convolutional-Neural-Networks|Convolutional Neural Networks]]**: Specialized architectures for spatial data
-2. **[[MIT-6S191-Deep-Generative-Modeling|Deep Generative Modeling]]**: Creating new data with neural networks
-3. **[[MIT-6S191-Deep-Reinforcement-Learning|Deep Reinforcement Learning]]**: Learning through interaction
+2. **Deep Generative Modeling**: Creating new data with neural networks
+3. **Deep Reinforcement Learning**: Learning through interaction
 4. **[[Technical/Programming/NVIDIA-CUDA-From-History-to-AI-Revolution|NVIDIA CUDA: From History to AI Revolution]]**: Optimizing sequence model training
 
 ## Related Resources

@@ -769,8 +769,8 @@ Convolutional Neural Networks have revolutionized computer vision by learning hi
 
 ### Continue Your Journey
 
-1. **[[MIT-6S191-Deep-Generative-Modeling|Deep Generative Modeling]]**: Creating new visual content
-2. **[[MIT-6S191-Deep-Reinforcement-Learning|Deep Reinforcement Learning]]**: Vision-guided decision making
+1. **Deep Generative Modeling**: Creating new visual content
+2. **Deep Reinforcement Learning**: Vision-guided decision making
 3. **[[Technical/Programming/NVIDIA-CUDA-From-History-to-AI-Revolution|NVIDIA CUDA: From History to AI Revolution]]**: Optimizing CNN training performance and implementing efficient vision algorithms
 
 ## Related Resources

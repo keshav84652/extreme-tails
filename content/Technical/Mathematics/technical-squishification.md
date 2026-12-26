@@ -181,10 +181,12 @@ The optimal $k^*$ balances these competing terms.
 
 Stereotype formation represents pathological categorical squishification where within-group variance is artificially collapsed. Let $G_1, G_2$ be two groups with distributions $p_1(x), p_2(x)$. Stereotyping implements:
 
-$$f_{\text{stereotype}}(x) = \begin{cases}
+$$
+f_{\text{stereotype}}(x) = \begin{cases}
 \mu_1 & \text{if } x \in G_1 \\
 \mu_2 & \text{if } x \in G_2
-\end{cases}$$
+\end{cases}
+$$
 
 This extreme squishification loses all within-group variance, creating **stereotype distortion**:
 
